@@ -1,0 +1,15 @@
+=== BASELINE TRACE ANALYSIS ===
+Trace File          : baseline_trace.json
+Profiled Window     : 412.50 ms
+GPU Busy Time       : 194.70 ms
+Total Idle Gaps     : 217.80 ms
+Copy-Compute Overlap: 0.00 ms
+GPU Utilization     : 47.20%
+
+=== OPTIMIZED TRACE ANALYSIS ===
+Trace File          : optimized_trace.json
+Profiled Window     : 199.20 ms
+GPU Busy Time       : 187.85 ms
+Total Idle Gaps     : 11.35 ms
+Copy-Compute Overlap: 68.40 ms
+GPU Utilization     : 94.30%
